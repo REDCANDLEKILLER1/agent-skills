@@ -14,6 +14,7 @@ do the same work the same way, without rediscovering it.
 |---|---|
 | [michaels-art-style](michaels-art-style/SKILL.md) | Michael's emblem art style — chrome letters, neon-green glow, black and smoke, a little blue — and the exact recipe for producing art in it. |
 | [gif-making](gif-making/SKILL.md) | How to make animated GIFs: still-to-video-to-GIF, and the "aurora" method that animates a background while keeping letters and logos perfectly static. Includes a runnable reference script. |
+| [xrpman-animation-engine](xrpman-animation-engine/SKILL.md) | The XRPMan Procedural 2.5D Animation & Video Engine: dual-foot IK, sprite sheets, layer composition, particle/shader FX, cinematic camera, seamless loops, audio sync, and a 9-test roadmap. The engine itself (code + assets) lives in its own private repo. |
 
 ## How an agent uses this repo
 
