@@ -168,7 +168,7 @@ A renderer cannot cleanly separate a flattened image into layers. Supply:
 | Test | Objective | Status |
 |---|---|---|
 | 01 | Basic MP4 rendering | ✅ Done (GPT sandbox, 2026-12-13 — pipeline proven, movement not) |
-| 02 | Animated holograms & energy | Character integration proven (2026-12-13: canonical XRPMan composited into the chamber scene, integrated render ffprobe-clean); canonical chamber background + final panel staging still owed |
+| 02 | Animated holograms & energy | PROVEN (2026-12-13: canonical chamber background + canonical XRPMan; waveform animated inside the art's own pedestal screen — frame edges measured, not eyeballed — beam shimmer, cone particles, floor reflection; ffprobe-clean) |
 | 03 | Natural breathing & blinking | PROVEN on canonical art (2026-12-13: chest-pivot breathing, blink swap verified mid-blink on the real sliced layers, head tilt, measured rig) |
 | 04 | Articulated arm gestures | Unproven |
 | 05 | Proper walking cycle (dual-foot IK) | Unproven |
