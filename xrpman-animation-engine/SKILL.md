@@ -168,7 +168,7 @@ A renderer cannot cleanly separate a flattened image into layers. Supply:
 | Test | Objective | Status |
 |---|---|---|
 | 01 | Basic MP4 rendering | ✅ Done (GPT sandbox, 2026-12-13 — pipeline proven, movement not) |
-| 02 | Animated holograms & energy | Next |
+| 02 | Animated holograms & energy | Pipeline proven on fallback scene (2026-12-13); canonical assets pending |
 | 03 | Natural breathing & blinking | Unproven |
 | 04 | Articulated arm gestures | Unproven |
 | 05 | Proper walking cycle (dual-foot IK) | Unproven |
