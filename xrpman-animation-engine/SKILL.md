@@ -170,7 +170,7 @@ A renderer cannot cleanly separate a flattened image into layers. Supply:
 | 01 | Basic MP4 rendering | ✅ Done (GPT sandbox, 2026-12-13 — pipeline proven, movement not) |
 | 02 | Animated holograms & energy | PROVEN (2026-12-13: canonical chamber background + canonical XRPMan; waveform animated inside the art's own pedestal screen — frame edges measured, not eyeballed — beam shimmer, cone particles, floor reflection; ffprobe-clean) |
 | 03 | Natural breathing & blinking | PROVEN on canonical art (2026-12-13: chest-pivot breathing, blink swap verified mid-blink on the real sliced layers, head tilt, measured rig) |
-| 04 | Articulated arm gestures | **FK mechanics PROVEN** 2026-12-13 (whole-arm raise; elbow split next) |
+| 04 | Articulated arm gestures | **PROVEN** 2026-12-13 — GPT production elbow FK, PR #3 merged (audit 7/7) |
 | 05 | Proper walking cycle (dual-foot IK) | Unproven |
 | 06 | Multiple interacting characters | Unproven |
 | 07 | Cinematic combat sequences | Unproven |
