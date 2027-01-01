@@ -18,6 +18,12 @@ skill. Provenance for everything is in [SOURCES.md](SOURCES.md).
 | [tdd](tdd/SKILL.md) | The red → green loop with tests worth keeping: seams, good vs. bad tests, mocking discipline, the anti-patterns (implementation-coupled, tautological, mock drift, horizontal slicing). Includes example and mocking references. | Adapted from Matt Pocock (MIT) |
 | [code-review](code-review/SKILL.md) | Review a diff since a fixed point on two separate axes — Standards (repo rules + Fowler's smell baseline) and Spec (did it build what was asked) — in parallel, reported side by side. | Adapted from Matt Pocock (MIT) |
 
+## Reverse engineering and asset pipelines
+
+| Skill | What it teaches | Origin |
+|---|---|---|
+| [game-asset-extraction](game-asset-extraction/SKILL.md) | Take a modern game's own archives apart and publish the results: carving index with byte-coverage accounting and in-place upgrades, hash-name recovery with control runs, fitting an undocumented texture codec (BCPack) against known mips and verifying in dB, exact-geometry glTF export with provenance sidecars, and the LeonidaPedia publishing pattern (GLB + meshopt, per-model metadata, checksum catalog, gaps stated on the page). Includes a reference file with sources and figures. | Distilled from SixNG (GPL-3.0) and LeonidaPedia — techniques in our words, nothing copied |
+
 ## Knowledge that compounds
 
 | Skill | What it teaches | Origin |

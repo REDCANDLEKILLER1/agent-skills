@@ -54,6 +54,17 @@ two-sentence paraphrases of pstack's 24 `principle-*` skills, written
 for this repo; the originals are linked, not copied. Third-party
 standalone "pstack" ports were **not** used as sources.
 
+## Studied — techniques distilled, nothing copied
+
+Reviewed 2027-01-01 at the owner's direction ("as modern as it gets —
+this game was released this year"). Only methods were taken, rewritten
+in our own words; no code, assets, or passages from either source
+appear in this repo.
+
+| Skill | Sources | Notes |
+|---|---|---|
+| `game-asset-extraction` | SixNG — https://github.com/REDCANDLEKILLER1/SixNG (GPL-3.0; README and THIRD_PARTY_NOTICES.md read in full) · LeonidaPedia — https://leonidapedia.wiki/models/characters and https://leonidapedia.wiki/models/ (library, downloads and developer pages read) | SixNG is a GTA VI (RPF9) asset extractor; its README documents the carving index, BCPack fitting method and export contracts this skill generalizes. LeonidaPedia's model library (139,508 GLBs from game build 1.0.2.1) is the publishing exemplar. GPL-3.0 covers SixNG's code, which is **not** reproduced here — the skill is an original methods write-up, MIT like the rest of this repo's original text. The WebP/Apple caution in the skill is the owner's own production lesson (2026-11-26). |
+
 ## Deliberately excluded
 
 From the same review (Dec 28, 2026) that produced the adaptations above,

@@ -40,6 +40,7 @@ Full catalog with groupings: **[INDEX.md](INDEX.md)**.
 | [domain-modeling](domain-modeling/SKILL.md) | Sharpen a project's language as you design: challenge terms, keep a GLOSSARY.md, record only the decisions that earn an ADR. |
 | [tdd](tdd/SKILL.md) | The red → green loop with tests worth keeping: seams, anti-patterns, mocking discipline. |
 | [code-review](code-review/SKILL.md) | Two-axis review of a diff — Standards and Spec, in parallel, reported side by side so one can't mask the other. |
+| [game-asset-extraction](game-asset-extraction/SKILL.md) | Extract a modern game's assets from its own archives and publish them as a library: carving index, codec reverse-engineering verified in dB, exact glTF export with sidecars, checksum-catalog publishing. Distilled from SixNG and LeonidaPedia. |
 | [memory-lint-and-filing](memory-lint-and-filing/SKILL.md) | Keep an agent-maintained memory/wiki healthy: periodic lint for contradictions, staleness, and orphans — and file good answers back as pages. |
 | [pstack-principles](pstack-principles/SKILL.md) | Reference page: 24 named engineering principles from Lauren Tan's pstack, summarized for steering work by name. |
 | [michaels-art-style](michaels-art-style/SKILL.md) | Michael's emblem art style — chrome letters, neon-green glow, black and smoke, a little blue — and the exact recipe for producing art in it. |
@@ -103,8 +104,9 @@ section, and in [SOURCES.md](SOURCES.md); bump `version` and
 Original work is Michael Nappier's. Adapted skills come from Matt
 Pocock's skills (MIT), the pstack principles by Lauren Tan (MIT, via
 cursor/plugins), and a pattern from Andrej Karpathy's LLM Wiki idea
-file — each credited in its skill and in the full ledger at
-[SOURCES.md](SOURCES.md).
+file. `game-asset-extraction` distills methods from SixNG (GPL-3.0)
+and LeonidaPedia, with nothing copied — each credited in its skill
+and in the full ledger at [SOURCES.md](SOURCES.md).
 
 ## License
 
